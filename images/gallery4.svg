@@ -1,0 +1,5 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#e6f5e6"/>
+  <text x="50%" y="50%" font-family="Arial" font-size="20" fill="#5d965d" text-anchor="middle">Foto Galeri 4</text>
+  <rect x="20" y="20" width="260" height="260" fill="none" stroke="#5d965d" stroke-width="2" rx="5" ry="5"/>
+</svg>

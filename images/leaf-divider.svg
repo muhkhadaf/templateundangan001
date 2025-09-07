@@ -1,0 +1,20 @@
+<svg width="300" height="50" xmlns="http://www.w3.org/2000/svg">
+  <!-- Garis tengah -->
+  <line x1="10" y1="25" x2="290" y2="25" stroke="#A1887F" stroke-width="1" opacity="0.7"/>
+  
+  <!-- Daun kiri -->
+  <g transform="translate(100,25)">
+    <path d="M0,0 Q-15,-10 -30,0 Q-15,10 0,0" fill="#8D6E63" opacity="0.6"/>
+    <path d="M0,0 Q-10,-5 -20,0 Q-10,5 0,0" fill="#A1887F" opacity="0.8"/>
+  </g>
+  
+  <!-- Daun kanan -->
+  <g transform="translate(200,25)">
+    <path d="M0,0 Q15,-10 30,0 Q15,10 0,0" fill="#8D6E63" opacity="0.6"/>
+    <path d="M0,0 Q10,-5 20,0 Q10,5 0,0" fill="#A1887F" opacity="0.8"/>
+  </g>
+  
+  <!-- Ornamen tengah -->
+  <circle cx="150" cy="25" r="5" fill="#D4AF37" opacity="0.9"/>
+  <circle cx="150" cy="25" r="3" fill="#A1887F" opacity="0.8"/>
+</svg>

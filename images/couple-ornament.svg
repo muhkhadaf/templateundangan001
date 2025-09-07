@@ -1,0 +1,43 @@
+<svg width="150" height="150" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ornamen sudut dengan animasi -->
+  <g transform="translate(75,75)">
+    <!-- Lingkaran luar -->
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#D4AF37" stroke-width="2" opacity="0.3">
+      <animate attributeName="r" values="60;65;60" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Bunga tengah -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0;360" dur="20s" repeatCount="indefinite"/>
+      
+      <!-- Kelopak bunga -->
+      <path d="M0,-25 Q-10,-35 0,-45 Q10,-35 0,-25" fill="#A1887F" opacity="0.7"/>
+      <path d="M0,-25 Q-10,-35 0,-45 Q10,-35 0,-25" fill="#A1887F" opacity="0.7" transform="rotate(45)"/>
+      <path d="M0,-25 Q-10,-35 0,-45 Q10,-35 0,-25" fill="#A1887F" opacity="0.7" transform="rotate(90)"/>
+      <path d="M0,-25 Q-10,-35 0,-45 Q10,-35 0,-25" fill="#A1887F" opacity="0.7" transform="rotate(135)"/>
+      <path d="M0,-25 Q-10,-35 0,-45 Q10,-35 0,-25" fill="#A1887F" opacity="0.7" transform="rotate(180)"/>
+      <path d="M0,-25 Q-10,-35 0,-45 Q10,-35 0,-25" fill="#A1887F" opacity="0.7" transform="rotate(225)"/>
+      <path d="M0,-25 Q-10,-35 0,-45 Q10,-35 0,-25" fill="#A1887F" opacity="0.7" transform="rotate(270)"/>
+      <path d="M0,-25 Q-10,-35 0,-45 Q10,-35 0,-25" fill="#A1887F" opacity="0.7" transform="rotate(315)"/>
+    </g>
+    
+    <!-- Pusat bunga -->
+    <circle cx="0" cy="0" r="8" fill="#D4AF37" opacity="0.9">
+      <animate attributeName="opacity" values="0.9;1;0.9" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Titik-titik dekoratif -->
+    <circle cx="0" cy="-40" r="2" fill="#D4AF37" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="28" cy="-28" r="2" fill="#D4AF37" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="40" cy="0" r="2" fill="#D4AF37" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="28" cy="28" r="2" fill="#D4AF37" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="1.7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

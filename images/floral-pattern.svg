@@ -1,0 +1,30 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pola berulang untuk background -->
+  <defs>
+    <pattern id="floral" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+      <!-- Bunga kecil 1 -->
+      <g transform="translate(20,20)">
+        <circle cx="0" cy="0" r="5" fill="#D7CCC8" opacity="0.3"/>
+        <circle cx="0" cy="0" r="2" fill="#A1887F" opacity="0.3"/>
+      </g>
+      
+      <!-- Bunga kecil 2 -->
+      <g transform="translate(70,30)">
+        <circle cx="0" cy="0" r="4" fill="#D7CCC8" opacity="0.3"/>
+        <circle cx="0" cy="0" r="1.5" fill="#A1887F" opacity="0.3"/>
+      </g>
+      
+      <!-- Daun kecil 1 -->
+      <path d="M40,50 Q50,40 60,50 Q50,60 40,50" fill="#8D6E63" opacity="0.2"/>
+      
+      <!-- Daun kecil 2 -->
+      <path d="M80,70 Q90,60 100,70 Q90,80 80,70" fill="#8D6E63" opacity="0.2"/>
+      
+      <!-- Garis tipis dekoratif -->
+      <path d="M10,80 Q30,60 50,80 Q70,100 90,80" fill="none" stroke="#A1887F" stroke-width="0.5" opacity="0.2"/>
+    </pattern>
+  </defs>
+  
+  <!-- Menggunakan pola sebagai background -->
+  <rect width="200" height="200" fill="url(#floral)"/>
+</svg>
